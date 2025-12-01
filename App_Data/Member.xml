@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Members>
+  <!-- Example member account - password is "password123" hashed with SHA-256 -->
+  <Member>
+    <Username>member</Username>
+    <PasswordHash>ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f</PasswordHash>
+    <Email>member@example.com</Email>
+    <FullName>Test Member</FullName>
+    <DateCreated>2025-11-19T00:00:00</DateCreated>
+  </Member>
+  
+  <!-- Add more members as they self-register -->
+</Members>
